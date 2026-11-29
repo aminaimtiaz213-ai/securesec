@@ -1,0 +1,55 @@
+# CyberSec Management Platform — Full Project
+
+All source files for your cybersecurity full-stack project.
+
+## Folder structure
+
+```
+CyberSec-Project/
+├── backend/              FastAPI API (Python)
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── routers/      Auth, Vault, Dashboard, etc.
+│   │   ├── models/       Database models
+│   │   ├── schemas/
+│   │   ├── core/         JWT, AES encryption
+│   │   └── services/
+│   ├── seed_data.py
+│   ├── requirements.txt
+│   └── .env.example
+├── frontend/             React + Tailwind UI
+│   ├── src/
+│   │   ├── pages/
+│   │   ├── components/
+│   │   └── api.js
+│   └── package.json
+├── database/
+│   └── oracle_schema.sql
+├── start-project.bat     Double-click to run (Windows)
+├── START-HERE.md
+├── RUN-ON-ANOTHER-LAPTOP.md
+└── README.md
+```
+
+## How to run
+
+1. Install **Python 3.10+** and **Node.js 18+**
+2. Open Terminal in `backend`:
+   ```
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+   copy .env.example .env
+   python seed_data.py
+   ```
+3. Open Terminal in `frontend`:
+   ```
+   npm install
+   ```
+4. Double-click **start-project.bat** OR run backend + frontend manually
+5. Open **http://localhost:5173**
+6. Login: **admin@cybersec.com** / **Admin@12345**
+
+## Note
+
+`node_modules` and `venv` are not included — run `npm install` and `pip install` after copy.
